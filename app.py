@@ -116,6 +116,10 @@ def sobre():
 def sobre_sim9():
     return send_from_directory(HTML_DIR, 'sobre-sim9.html')
 
+@app.route('/sgc')
+def sgc():
+    return send_from_directory(HTML_DIR, 'sgc.html')
+
 @app.route('/planos')
 @app.route('/precos')
 def planos():
